@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { useNavigate } from "react-router-dom";
+import { useNavigate, NavLink } from "react-router-dom";
 import "../style.css";
 
 function AdminDashboard() {
@@ -40,11 +40,23 @@ function AdminDashboard() {
     <div className="admin-container">
       {/* SIDEBAR */}
       <aside className="admin-sidebar">
-        <h2>En'Three Travel</h2>
+        <h2>🌍 En'Three</h2>
         <ul>
-          <li className="active">Dashboard</li>
-          <li>Paket Wisata</li>
-          <li>Transaksi</li>
+          <li>
+            <NavLink to="/admin" className="nav-link">
+              📊 Dashboard
+            </NavLink>
+          </li>
+          <li>
+            <NavLink to="/admin/paket" className="nav-link">
+              🧳 Paket Wisata
+            </NavLink>
+          </li>
+          <li>
+            <NavLink to="/admin/transaksi" className="nav-link">
+              💳 Transaksi
+            </NavLink>
+          </li>
         </ul>
       </aside>
 
@@ -52,9 +64,9 @@ function AdminDashboard() {
       <main className="admin-main">
         {/* HEADER */}
         <header className="admin-topbar">
-          <h3>Admin Dashboard</h3>
+          <h3>📊 Admin Dashboard</h3>
           <button className="logout-btn" onClick={handleLogout}>
-            Logout
+            🚪 Logout
           </button>
         </header>
 
@@ -62,21 +74,21 @@ function AdminDashboard() {
         <section className="admin-stats">
           <div className="stat-card">
             <h4>{paket.length}</h4>
-            <p>Total Paket</p>
+            <p>🧳 Total Paket</p>
           </div>
           <div className="stat-card">
             <h4>0</h4>
-            <p>User</p>
+            <p>👤 User</p>
           </div>
           <div className="stat-card">
             <h4>0</h4>
-            <p>Booking</p>
+            <p>📑 Booking</p>
           </div>
         </section>
 
         {/* FORM */}
         <section className="admin-form">
-          <h3>Tambah Paket Wisata</h3>
+          <h3>➕ Tambah Paket Wisata</h3>
           <div className="form-grid">
             <input
               type="text"
@@ -96,16 +108,16 @@ function AdminDashboard() {
               value={harga}
               onChange={(e) => setHarga(e.target.value)}
             />
-            <button onClick={tambahPaket}>Simpan</button>
+            <button onClick={tambahPaket}>💾 Simpan</button>
           </div>
         </section>
 
         {/* TABLE */}
         <section className="admin-table">
-          <h3>Daftar Paket Wisata</h3>
+          <h3>📋 Daftar Paket Wisata</h3>
 
           {paket.length === 0 ? (
-            <p className="empty">Belum ada paket wisata</p>
+            <p className="empty">Belum ada paket wisata 😴</p>
           ) : (
             <table>
               <thead>
@@ -127,7 +139,7 @@ function AdminDashboard() {
                         className="btn-delete"
                         onClick={() => hapusPaket(item.id)}
                       >
-                        Hapus
+                        🗑️ Hapus
                       </button>
                     </td>
                   </tr>
