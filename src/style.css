@@ -445,3 +445,100 @@ body {
   color: #888;
   margin-top: 10px;
 }
+/* NAVBAR */
+.navbar {
+  background: #0d6efd;
+  color: white;
+  padding: 16px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.logout-btn {
+  background: white;
+  color: #0d6efd;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+/* HERO */
+.hero {
+  background: linear-gradient(to right, #0d6efd, #3b82f6);
+  color: white;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 36px;
+}
+
+/* SECTION */
+.section-title {
+  text-align: center;
+  margin: 40px 0 20px;
+  font-size: 28px;
+}
+
+/* PAKET */
+.paket-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+  padding: 0 40px 40px;
+}
+
+.paket-card {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+}
+
+.paket-card:hover {
+  transform: translateY(-5px);
+}
+
+.paket-img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.paket-info {
+  padding: 16px;
+}
+
+.lokasi {
+  color: gray;
+}
+
+.harga {
+  color: #0d6efd;
+  margin: 10px 0;
+}
+
+.booking-btn {
+  width: 100%;
+  padding: 10px;
+  background: #0d6efd;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.empty-text {
+  text-align: center;
+  color: gray;
+}
